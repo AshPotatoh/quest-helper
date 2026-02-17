@@ -394,7 +394,7 @@ public class GardenOfTranquillity extends BasicQuestHelper
 			566, 133);
 
 		talkToElstan = new NpcStep(this, NpcID.ELSTAN, new WorldPoint(3056, 3311, 0),
-			"Talk to Elstan north west of Draynor Village.", ringOfCharosA.equipped());
+			"Talk to Elstan north west of Draynor Village while wearing the Ring of charos(a).", ringOfCharosA.equipped());
 		talkToElstan.addDialogSteps("Do you have any delphinium seeds to spare?", "[Charm] That is why I have come to" +
 			" an expert for advice.", "[Charm] Not just AN expert, Elstan - they say you are THE expert.", "[Charm] " +
 			"Oh no, I love listening to gardening stories...", "[Charm] Millions? Ah, just what I wanted to hear...", "Okay, I'll grow you some marigolds.");
